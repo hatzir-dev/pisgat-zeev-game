@@ -1,7 +1,7 @@
 // Service worker: makes the game installable and playable offline.
 // Navigation checks for the latest app; cached assets keep offline play quick.
 // Leaderboard requests (workers.dev) always go to the network.
-const CACHE = 'pz-merkaz-v153';
+const CACHE = 'pz-merkaz-v154';
 const SHELL = [
   './',
   './index.html',
