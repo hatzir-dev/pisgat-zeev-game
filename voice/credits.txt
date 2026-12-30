@@ -1,0 +1,13 @@
+קולות הדמויות במשחק
+===================
+הדיבור נוצר במחשב ואינו הקלטה של אנשים. הוא הופק מראש במודל דיבור עברי,
+והמשחק רק משמיע את הקבצים.
+
+The voices in this game are machine-generated speech, not recordings of people.
+  Model:   BlueTTS / BlueV3 by Maxim Melichov and contributors (MIT)
+           https://github.com/maxmelichov/BlueTTS
+  Decoder: derived from Supertonic-3, Supertone Inc. (BigScience OpenRAIL-M)
+           https://huggingface.co/Supertone/supertonic-3
+  Voices:  the stock voices of the model, computed from speakers of LibriTTS-R
+           (CC BY 4.0) https://www.openslr.org/141/
+           Pitch and pace were changed; children's lines are adult voices raised.
